@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Gestão de Vendas</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+
+</head>
+<body>
+
+<header>
+    <h1>Gestão de Vendas</h1>
+</header>
+
+<!-- CARD 1: Registrar Venda -->
+<div class="card">
+    <h2>Registrar Venda</h2>
+
+    <input id="produto" placeholder="Produto">
+    <input id="preco" type="number" placeholder="Preço">
+    <input id="quantidade" type="number" placeholder="Quantidade">
+    <input id="data" type="date">
+
+    <button onclick="adicionarVenda()">Adicionar</button>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Produto</th>
+                <th>Preço</th>
+                <th>Qtd</th>
+                <th>Data</th>
+                <th>Total</th>
+            </tr>
+        </thead>
+        <tbody id="tabela"></tbody>
+    </table>
+
+    <button onclick="exportarExcel()">Exportar Excel</button>
+    <button onclick="exportarWord()">Exportar Word</button>
+</div>
+
+<!-- CARD 2: Conversor de Moeda -->
+<div class="card">
+    <h2>Conversor de Moeda</h2>
+
+    <input id="valor" type="number" placeholder="Valor em Real">
+
+    <select id="moeda">
+        <option value="USD">Dólar</option>
+        <option value="EUR">Euro</option>
+        <option value="AOA">Kwanza</option>
+    </select>
+
+    <button onclick="converter()">Converter</button>
+
+    <p id="resultado"></p>
+</div>
+
+<!-- CARD 3: Gráfico de Vendas -->
+<canvas id="grafico" style="margin-top: 20px;"></canvas>
+
+<!-- CARD 4: Sobre / Contato -->
+<div class="card">
+    <h2>Sobre / Contato</h2>
+    <p>Olá! Meu nome é <strong>Josias Cavongo Sandono</strong>.<br>
+       Sou estudante de Gestão de Recursos Humanos e desenvolvi este sistema de Gestão de Vendas.</p>
+    <p>
+        📧 Email: <a href="mailto:josiascavongo751@gmail.com">josiascavongo751@gmail.com</a><br>
+        📞 Telefone: <a href="tel:+244976459853">+244 976 459 853</a>
+    </p>
+</div>
+
+</body>
+</html>
